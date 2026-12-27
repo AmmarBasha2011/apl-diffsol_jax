@@ -1,20 +1,21 @@
 {
- "name": "diffsol_jax",
- "package": "diffsol-jax",
- "version": "1.0.0",
- "title": "مكتبة diffsol_jax للغة APL",
- "description": "مكتبة diffsol_jax للغة APL. كلمات عربية للغة APL تلف حزمة diffsol_jax.",
- "entry": "diffsol_jax_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "diffsol-jax"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "diffsol_jax"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-diffsol_jax"
+  "name": "diffsol_jax",
+  "package": "diffsol-jax",
+  "version": "1.0.0",
+  "title": "مكتبة diffsol_jax للغة APL",
+  "description": "مكتبة diffsol_jax للغة APL. كلمات عربية للغة APL تلف حزمة diffsol_jax. jaxtyping (~55 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "diffsol_jax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "diffsol-jax",
+    "jaxtyping"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "diffsol_jax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-diffsol_jax"
 }
